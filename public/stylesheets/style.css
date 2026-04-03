@@ -6,3 +6,37 @@ body {
 a {
   color: #00B7FF;
 }
+
+/* Header */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+.logo img { height:48px; }
+.nav { list-style: none; margin: 0; padding: 0; display:flex; gap:12px; }
+.nav a { text-decoration: none; color: #333; }
+
+/* Main */
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+.hero { padding: 28px 0; }
+.hero h1 { font-size: 28px; margin: 0 0 8px 0; }
+.lead { color: #444; margin-bottom: 12px; }
+.button { display: inline-block; background:#007acc; color:#fff; padding:8px 14px; border-radius:4px; text-decoration:none; }
+
+.features { display:flex; gap:16px; flex-wrap:wrap; margin-top:16px; }
+.feature { flex:1 1 220px; background:#f9f9f9; padding:12px; border-radius:6px; }
+
+/* Footer */
+.site-footer { border-top:1px solid #eee; padding:16px 0; margin-top:40px; background:#fff; }
+.site-footer p { margin:6px 0; color:#666; }

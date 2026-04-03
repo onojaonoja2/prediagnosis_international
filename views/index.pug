@@ -1,5 +1,25 @@
 extends layout
 
 block content
-  h1= title
-  p Welcome to #{title}
+  .hero
+    h1 ...We Try And Stop Today, What Could Stop You Tomorrow
+    p.lead At PreDiagnosis International we focus on early detection, treatment and community health to reduce preventable deaths across Africa.
+    p: a.button(href='/contact') Make Appointment
+
+  .features
+    .feature
+      h3 Early Detection
+      p Risk assessment and early detection of disease at the molecular level—when intervention can be most effective and cost-saving.
+    .feature
+      h3 Treatment
+      p Personalized treatment targeted at root causes—for improved outcomes and faster recovery.
+    .feature
+      h3 Management
+      p Active and ongoing monitoring of your treatment response—until you're fully restored.
+    .feature
+      h3 Medical Research
+      p Advancing knowledge across all aspects of medical practice to shape better health systems.
+
+  .about
+    h2 About Us
+    p In 2023 alone, Africa recorded an estimated 11.7 million deaths. Many result from preventable and undetected conditions such as hypertension. At PreDiagnosis International (PDI) we focus on early detection, community outreach, and evidence-based care to reduce these avoidable deaths.

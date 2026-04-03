@@ -1,0 +1,25 @@
+extends layout
+
+block content
+  .hero
+    h1 Contact Us
+    p.lead Get in touch to make an appointment or learn more about our programs.
+
+  .contact-info
+    h3 Quick Contact
+    ul
+      li: a(href='tel:+2347074711387') +2347074711387
+      li: a(href='mailto:info@prediagnosis.org') info@prediagnosis.org
+      li 7th Floor, Yobe Investment House, 816 Ahmadu Bello Way, Central Business District, Abuja, FCT
+
+  .contact-form
+    h3 Send a Message
+    form(action='/contact', method='post')
+      label(for='name') Name
+      input(type='text', name='name', id='name')
+      label(for='email') Email
+      input(type='email', name='email', id='email')
+      label(for='message') Message
+      textarea(name='message', id='message')
+      br
+      button(type='submit') Send
