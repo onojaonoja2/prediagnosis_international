@@ -1,24 +1,86 @@
 doctype html
-html
+html(lang="en")
   head
     meta(charset='utf-8')
     meta(name='viewport', content='width=device-width, initial-scale=1')
-    title= title
-    link(rel='stylesheet', href='/stylesheets/style.css')
+    title PreDiagnosis International
+    link(rel="preconnect" href="https://fonts.googleapis.com")
+    link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+    link(href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css")
+    link(rel='stylesheet' href='/stylesheets/style.css')
   body
     header.site-header
-      .container
+      .container.header-container
         a.logo(href='/')
-          img(src='/images/pdiImage.png', alt='PDI logo')
-        nav
-          ul.nav
-            li: a(href='/') Home
-            li: a(href='/about') About
-            li: a(href='/team') Team
-            li: a(href='/contact') Contact
-    main.container
+          //- Using text or visual logo if img not present
+          img(src='/images/pdiImage.png' alt='PDI logo' onerror="this.style.display='none'; this.nextElementSibling.style.display='block';")
+          span.fallback-logo(style="display:none;") PREDIAGNOSIS
+        nav.main-nav
+          ul.nav-list
+            li: a.nav-link.active(href='/') Home
+            li: a.nav-link(href='/about') About Us
+            li.dropdown
+              a.nav-link(href='#') Initiatives 
+                i.fa-solid.fa-chevron-down
+            li.dropdown
+              a.nav-link(href='#') Services 
+                i.fa-solid.fa-chevron-down
+            li: a.nav-link(href='/press') Press Releases
+            li: a.nav-link(href='/team') Our Team
+        button.mobile-menu-toggle
+          i.fa-solid.fa-bars
+          
+    main
       block content
+
     footer.site-footer
-      .container
-        p © PreDiagnosis Intl. All rights reserved.
-        p Quick Contact: a(href='tel:+2347074711387') +2347074711387 | a(href='mailto:info@prediagnosis.org') info@prediagnosis.org
+      .container.footer-container
+        .footer-col.footer-brand
+          //- img.footer-logo(src='/images/pdiImage.png' alt='PDI logo' onerror="this.src='https://placehold.co/200x50/13203b/FFF?text=PDI+Logo';")
+          h3.footer-logo-text PREDIAGNOSIS 
+            span International
+          p.footer-address
+            | 7th Floor, Yobe Investment House,
+            br
+            | 816 Ahmadu Bello Way, Central
+            br
+            | Business District,
+            br
+            | Abuja, Federal Capital Territory.
+          a.footer-link-action(href='/contact') Contact Us 
+            i.fa-solid.fa-arrow-right
+            
+        .footer-col.footer-links
+          h4 Company
+          ul
+            li: a(href='/press') Press Releases
+            li: a(href='/contact') Contact Us
+            li: a(href='/about') About Us
+            li: a(href='/team') Team
+            
+        .footer-col.footer-links
+          h4 Parent Companies
+          ul
+            li: a(href='#') EC BIO Health Ventures
+            li: a(href='#') Elkris Benevolent Foundation
+            
+        .footer-col.footer-contact
+          .quick-contact-card
+            h4 Quick Contact
+            a.phone-link(href='tel:+2347074711387') 
+              i.fa-solid.fa-phone
+              |  +234 7074 711 387
+            a.email-link(href='mailto:info@prediagnosis.org') info@prediagnosis.org
+            .social-icons
+              a(href='#'): i.fa-brands.fa-facebook-f
+              a(href='#'): i.fa-brands.fa-instagram
+              a(href='#'): i.fa-brands.fa-twitter
+              
+      .footer-bottom
+        .container.footer-bottom-container
+          p Copyright © 2025 PreDiagnosis Intl. All rights reserved.
+          .footer-legal
+            a(href='/terms') Terms & Conditions
+            a(href='/privacy') Privacy Policy
+            a(href='/cookies') Cookies

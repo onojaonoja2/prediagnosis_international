@@ -1,25 +1,169 @@
 extends layout
 
 block content
-  .hero
-    h1 ...We Try And Stop Today, What Could Stop You Tomorrow
-    p.lead At PreDiagnosis International we focus on early detection, treatment and community health to reduce preventable deaths across Africa.
-    p: a.button(href='/contact') Make Appointment
+  // ===== HERO SECTION =====
+  section.hero-section
+    .hero-background
+      //- We use a gradient and placeholder background via CSS
+    .container.hero-container
+      .hero-content
+        h1.hero-title ...We Try And Stop Today, What Could Stop You Tomorrow
+        p.hero-subtitle The diabetes, heart attack, stroke and cancer of today started as mere "seeds", yesterday.
+        .hero-actions
+          a.btn.btn-white.rounded-pill(href='/about') More About Us 
+            i.fa-solid.fa-arrow-right
+          a.btn.btn-play(href='#')
+            span.play-icon-wrapper
+              i.fa-solid.fa-play
+            span.play-text See how we work
+      .hero-floating-icon
+        i.fa-solid.fa-comment-medical
 
-  .features
-    .feature
-      h3 Early Detection
-      p Risk assessment and early detection of disease at the molecular level—when intervention can be most effective and cost-saving.
-    .feature
-      h3 Treatment
-      p Personalized treatment targeted at root causes—for improved outcomes and faster recovery.
-    .feature
-      h3 Management
-      p Active and ongoing monitoring of your treatment response—until you're fully restored.
-    .feature
-      h3 Medical Research
-      p Advancing knowledge across all aspects of medical practice to shape better health systems.
+  // ===== INFO CARDS (OVERLAPPING HERO) =====
+  section.info-cards-section
+    .container
+      .info-cards-grid
+        .info-card
+          .card-icon: img(src='https://placehold.co/60x60/fdece6/ed5c2b?text=Icon' alt='Early Detection')
+          h4 Early Detection
+        .info-card
+          .card-icon: img(src='https://placehold.co/60x60/fdece6/ed5c2b?text=Icon' alt='Treatment')
+          h4 Treatment
+        .info-card
+          .card-icon: img(src='https://placehold.co/60x60/fdece6/ed5c2b?text=Icon' alt='Management')
+          h4 Management
+        .info-card.card-primary
+          h4 Medical Research
+          p Provide all medical aspects practice
+          a.card-link(href='/research') See Our Team  
+            i.fa-solid.fa-arrow-right
 
-  .about
-    h2 About Us
-    p In 2023 alone, Africa recorded an estimated 11.7 million deaths. Many result from preventable and undetected conditions such as hypertension. At PreDiagnosis International (PDI) we focus on early detection, community outreach, and evidence-based care to reduce these avoidable deaths.
+  // ===== ABOUT SECTION =====
+  section.about-section
+    .container.about-container
+      .about-image-col
+        .image-wrapper.rounded-lg.shadow-img
+          img.img-cover(src='https://placehold.co/600x800/d7e4ed/13203b?text=Medical+Checkup' alt='Medical checkup')
+      .about-content-col
+        h2.section-heading About One Million Africans Will Die Today. 
+          br 
+          | The Same Number Tomorrow.
+        p.text-muted From our grassroots data, countless lives are lost to things as simple as untreated hypertension—largely due to lack of awareness. Symptoms are often ignored or misunderstood until fatality occurs. It's a silent crisis, unfolding in real time.
+        p.text-muted The Centers for Disease Control and Prevention (CDC) has identified Noncommunicable Diseases (NCDs) like heart disease, cancer, chronic respiratory illness, and diabetes as the world's leading causes of death. These now exceed the toll of all communicable diseases combined.
+        ul.check-list
+          li 
+            i.fa-solid.fa-check
+            span We focus on early detection—spotting high-risk symptoms before they become fatal realities.
+          li 
+            i.fa-solid.fa-check
+            span Our community programs target people most vulnerable to NCDs, using practical, local strategies.
+          li 
+            i.fa-solid.fa-check
+            span Every life saved from preventable disease is a win against this invisible epidemic.
+
+  // ===== PEN INITIATIVE BANNER =====
+  section.pen-initiative-section
+    .container.pen-container
+      .pen-content
+        h2.text-white Basic Package Of Essential Noncommunicable (PEN) Diseases Initiative For Africa
+        p.text-white-50 Addressing Africa's Preventable Deaths Rate
+        .pen-actions
+          a.btn.btn-white.rounded-pill(href='/about') About Us 
+            i.fa-solid.fa-arrow-right
+          a.btn.btn-outline-white.rounded-pill(href='/contact') Contact Us
+      .pen-image-col
+        .image-placeholder-box
+          img.img-cover.rounded-md(src='https://placehold.co/800x500/eaeaea/7b8ca3?text=Community+Outreach' alt='Community Outreach')
+
+  // ===== PARTNERS =====
+  section.partners-section
+    .container
+      h3.text-center Meet Our Partners
+      .partners-logo-track
+        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=NMA' alt='Partner')
+        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=ECHO' alt='Partner')
+        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=Partner+3' alt='Partner')
+        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=Pranaheal' alt='Partner')
+        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=Elkris+Bio' alt='Partner')
+
+  // ===== TEAM DEPARTMENTS =====
+  section.team-dept-section
+    .container
+      .team-grid
+        .team-card
+          .card-img-wrapper: img(src='https://placehold.co/400x250/efefef/777?text=Admin+Office' alt='Admin')
+          .card-body
+            h4 PreDiagnosis Admin
+            p High grade administrative staff that manage and coordinate our worldwide...
+        .team-card
+          .card-img-wrapper: img(src='https://placehold.co/400x250/efefef/777?text=Clinical+Staff' alt='Clinical')
+          .card-body
+            h4 Clinical Department
+            p Doctors, nurses, pharmacists, and lab scientists, all work...
+        .team-card
+          .card-img-wrapper: img(src='https://placehold.co/400x250/efefef/777?text=Mobile+Clinic' alt='Outreach')
+          .card-body
+            h4 Outreach Department
+            p Public and community health care personnel...
+
+  // ===== EARLY DETECTION MANAGEMENT =====
+  section.management-strategy-section
+    .strategy-content
+      h3.text-white “EARLY DETECTION”
+        br
+        | OUR COMMUNITY HEALTH MANAGEMENT STRATEGY.
+      p.text-white-80 A wise man once said; “the diabetes, hypertension, stroke, heart attack, cancer and kidney failure of today, were nothing more than mere 'seed,' yesterday! At PDI, we believe, addressing NCDs at 'seed stages' is a concept that cannot be swept aside, if we are really serious about tackling Africa's increasing healthcare burden. That's why over time, we became known for the following; at PDI, we try to stop today, what could stop you tomorrow!
+      p.text-white-80 Our research across the continent reveals an unhealthy pattern of self-medication. Pharmacies and local drugs stores have been adopted as grassroots (primary) healthcare point by close to 70% of the population in the continent. In rural Africa, a patient may never get to sit before a doctor more than five times in his or her life-time. And that's usually as a result of some intervention outreach by an NGO. For the rest of their lives, they are left at the mercy of pharmacy attendants as the only alternative to a GP. Growing rate of organ damages such as sleep rise in kidney failure in Africa is a direct result. At PDI, we decided to do something about the situation.
+    .strategy-image
+      img.img-cover(src='https://placehold.co/800x800/d4e3ef/333?text=Team+Picture' alt='Management Team')
+
+  // ===== STANDARD SECTION =====
+  section.standard-section
+    .container
+      .standard-header
+        .header-content
+          h5 Setting The Standard For High Quality Care
+          h2 Since 2013
+        .header-desc
+          p At PreDiagnosis International, we are pioneering a preventive-first model of care. Our services focus on detecting diseases at their earliest stages, personalizing treatment, and ensuring constant monitoring for best health outcomes. Our commitment is to save lives and reduce avoidable deaths through innovation, precision, and people-centered care.
+          .standard-actions
+            a.btn.btn-primary.rounded-pill(href='/contact') Make Appointment 
+              i.fa-solid.fa-arrow-right
+            a.link-bold(href='/about') 
+              i.fa-solid.fa-arrow-right
+              |  Our Core Values
+              
+      .services-detail-grid
+        .service-detail-card
+          h4 Early Detection
+          p Risk assessment and early detection of disease at the molecular level—when intervention can be most effective and cost-saving.
+        .service-detail-card
+          h4 Treatment
+          p Personalized treatment targeted at root causes—for improved outcomes, faster recovery, and reduced complications.
+        .service-detail-card
+          h4 Management
+          p Active and ongoing monitoring of your treatment response—until you're fully restored to optimal health.
+        .service-detail-card
+          h4 Medical Research
+          p Advancing knowledge across all aspects of medical practice to shape better health systems and save more lives.
+
+  // ===== FUNNEL MODEL SECTION =====
+  section.model-section
+    .model-top-image
+      img.img-cover(src='https://placehold.co/1600x600/e6edf2/333?text=PDI+Facilities+and+Staff' alt='PDI Operations')
+    .model-bottom-bg
+      .container.model-container
+        .model-text-col
+          h2.text-white PDI MODEL FOR DELIVERING UNIVERSAL HEALTH COVERAGE (UHC) IN AFRICA
+          p.text-white-80 If there's one lesson to learn about healthcare delivery in Africa, it is the undeniable fact that most international healthcare concepts needed to be customised in order to fit in with the peculiar Africa terrain, when it comes to grassroots delivery.
+          p.text-white-80 Over the years, we successfully pioneered and perfected a unique funnel for grassroots UHC delivery; a network fusion of E-Clinic, Mobile Clinic and Walk-in Clinic
+        .model-funnel-col
+          .funnel-graphic
+            //- Visual representation of the funnel using CSS/HTML
+            .funnel-layer.layer-1 Community Outreaches
+            .funnel-layer.layer-2 PDI Mobile Clinic
+            .funnel-layer.layer-3 PDI Nation Wide Call Centre
+            .funnel-layer.layer-4 Network Of Pharmacy Outlets
+            .funnel-layer.layer-5 Network Of Laboratory Outlets
+            .funnel-layer.layer-6 PDI Walk In-Clinic
+            .funnel-layer.layer-7 Referral To Clinical Specialists
