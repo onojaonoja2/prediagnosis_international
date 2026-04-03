@@ -16,21 +16,19 @@ block content
             span.play-icon-wrapper
               i.fa-solid.fa-play
             span.play-text See how we work
-      .hero-floating-icon
-        i.fa-solid.fa-comment-medical
 
   // ===== INFO CARDS (OVERLAPPING HERO) =====
   section.info-cards-section
     .container
       .info-cards-grid
         .info-card
-          .card-icon: img(src='https://placehold.co/60x60/fdece6/ed5c2b?text=Icon' alt='Early Detection')
+          .card-icon: i.fa-solid.fa-stethoscope
           h4 Early Detection
         .info-card
-          .card-icon: img(src='https://placehold.co/60x60/fdece6/ed5c2b?text=Icon' alt='Treatment')
+          .card-icon: i.fa-solid.fa-pills
           h4 Treatment
         .info-card
-          .card-icon: img(src='https://placehold.co/60x60/fdece6/ed5c2b?text=Icon' alt='Management')
+          .card-icon: i.fa-solid.fa-heart-pulse
           h4 Management
         .info-card.card-primary
           h4 Medical Research
@@ -43,7 +41,7 @@ block content
     .container.about-container
       .about-image-col
         .image-wrapper.rounded-lg.shadow-img
-          img.img-cover(src='https://placehold.co/600x800/d7e4ed/13203b?text=Medical+Checkup' alt='Medical checkup')
+          img.img-cover(src='/images/Medical_checkup.jpg' alt='Medical checkup')
       .about-content-col
         h2.section-heading About One Million Africans Will Die Today. 
           br 
@@ -73,35 +71,39 @@ block content
           a.btn.btn-outline-white.rounded-pill(href='/contact') Contact Us
       .pen-image-col
         .image-placeholder-box
-          img.img-cover.rounded-md(src='https://placehold.co/800x500/eaeaea/7b8ca3?text=Community+Outreach' alt='Community Outreach')
+          img.img-cover.rounded-md(src='/images/community_outreach.jpeg' alt='Community Outreach')
 
   // ===== PARTNERS =====
   section.partners-section
     .container
       h3.text-center Meet Our Partners
-      .partners-logo-track
-        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=NMA' alt='Partner')
-        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=ECHO' alt='Partner')
-        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=Partner+3' alt='Partner')
-        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=Pranaheal' alt='Partner')
-        .partner-logo: img(src='https://placehold.co/150x60/FFF/333?text=Elkris+Bio' alt='Partner')
+      .swiper.partners-slider
+        .swiper-wrapper
+          .swiper-slide: .partner-logo: img(src='/images/pat1.png' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat2.png' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat3.jpg' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat4.jpg' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat5.png' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat6.jpg' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat7.png' alt='Partner')
+          .swiper-slide: .partner-logo: img(src='/images/pat8.jpg' alt='Partner')
 
   // ===== TEAM DEPARTMENTS =====
   section.team-dept-section
     .container
       .team-grid
         .team-card
-          .card-img-wrapper: img(src='https://placehold.co/400x250/efefef/777?text=Admin+Office' alt='Admin')
+          .card-img-wrapper: img(src='/images/admin_office.jpg' alt='Admin')
           .card-body
             h4 PreDiagnosis Admin
             p High grade administrative staff that manage and coordinate our worldwide...
         .team-card
-          .card-img-wrapper: img(src='https://placehold.co/400x250/efefef/777?text=Clinical+Staff' alt='Clinical')
+          .card-img-wrapper: img(src='/images/clinical_staff.jpg' alt='Clinical')
           .card-body
             h4 Clinical Department
             p Doctors, nurses, pharmacists, and lab scientists, all work...
         .team-card
-          .card-img-wrapper: img(src='https://placehold.co/400x250/efefef/777?text=Mobile+Clinic' alt='Outreach')
+          .card-img-wrapper: img(src='/images/mobile_clinic.png' alt='Outreach')
           .card-body
             h4 Outreach Department
             p Public and community health care personnel...
@@ -115,7 +117,7 @@ block content
       p.text-white-80 A wise man once said; “the diabetes, hypertension, stroke, heart attack, cancer and kidney failure of today, were nothing more than mere 'seed,' yesterday! At PDI, we believe, addressing NCDs at 'seed stages' is a concept that cannot be swept aside, if we are really serious about tackling Africa's increasing healthcare burden. That's why over time, we became known for the following; at PDI, we try to stop today, what could stop you tomorrow!
       p.text-white-80 Our research across the continent reveals an unhealthy pattern of self-medication. Pharmacies and local drugs stores have been adopted as grassroots (primary) healthcare point by close to 70% of the population in the continent. In rural Africa, a patient may never get to sit before a doctor more than five times in his or her life-time. And that's usually as a result of some intervention outreach by an NGO. For the rest of their lives, they are left at the mercy of pharmacy attendants as the only alternative to a GP. Growing rate of organ damages such as sleep rise in kidney failure in Africa is a direct result. At PDI, we decided to do something about the situation.
     .strategy-image
-      img.img-cover(src='https://placehold.co/800x800/d4e3ef/333?text=Team+Picture' alt='Management Team')
+      img.img-cover(src='/images/team_picture.jpeg' alt='Management Team')
 
   // ===== STANDARD SECTION =====
   section.standard-section
@@ -150,7 +152,7 @@ block content
   // ===== FUNNEL MODEL SECTION =====
   section.model-section
     .model-top-image
-      img.img-cover(src='https://placehold.co/1600x600/e6edf2/333?text=PDI+Facilities+and+Staff' alt='PDI Operations')
+      img.img-cover(src='/images/pdi_facilities_staffs.jpg' alt='PDI Operations')
     .model-bottom-bg
       .container.model-container
         .model-text-col
@@ -167,3 +169,20 @@ block content
             .funnel-layer.layer-5 Network Of Laboratory Outlets
             .funnel-layer.layer-6 PDI Walk In-Clinic
             .funnel-layer.layer-7 Referral To Clinical Specialists
+
+block scripts
+  script.
+    const swiper = new Swiper('.partners-slider', {
+      slidesPerView: 2,
+      spaceBetween: 30,
+      loop: true,
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+      },
+      breakpoints: {
+        640: { slidesPerView: 3, spaceBetween: 40 },
+        768: { slidesPerView: 4, spaceBetween: 50 },
+        1024: { slidesPerView: 5, spaceBetween: 60 },
+      }
+    });

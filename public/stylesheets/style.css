@@ -243,21 +243,29 @@
     color: #fff;
   }
   
-  .hero-floating-icon {
-    position: absolute;
-    right: 5%;
-    bottom: -80px;
-    width: 90px;
-    height: 90px;
-    background: var(--accent);
+  .floating-chat-widget {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 65px;
+    height: 65px;
+    background: var(--primary);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #fff;
-    font-size: 2rem;
-    box-shadow: 0 15px 30px rgba(44,187,229,0.3);
-    border: 6px solid #fff;
+    font-size: 1.8rem;
+    box-shadow: 0 10px 25px rgba(237,92,43,0.4);
+    z-index: 9999;
+    transition: all 0.3s ease;
+    border: 4px solid #fff;
+  }
+  
+  .floating-chat-widget:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(237,92,43,0.5);
+    color: #fff;
   }
   
   /* ==========================================================================
@@ -296,7 +304,12 @@
     width: 60px;
     height: 60px;
     border-radius: 12px;
-    overflow: hidden;
+    background: #fdece6;
+    color: var(--primary);
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin-bottom: 20px;
   }
   
@@ -417,17 +430,20 @@
     background: var(--bg-light);
   }
   
-  .partners-logo-track {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 40px;
-    margin-top: 40px;
+  .partners-slider {
+    margin-top: 50px;
+    padding: 20px 0;
   }
   
+  .partner-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
   .partner-logo img {
-    height: 50px;
+    max-height: 50px;
+    object-fit: contain;
     filter: grayscale(100%);
     opacity: 0.6;
     transition: all 0.3s;
@@ -769,7 +785,7 @@
   }
   
   @media (max-width: 768px) {
-    .main-nav, .hero-floating-icon { display: none; }
+    .main-nav { display: none; }
     .mobile-menu-toggle { display: block; }
     .hero-title { font-size: 2.5rem; }
     .hero-actions { flex-direction: column; align-items: flex-start; }
