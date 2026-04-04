@@ -1,0 +1,178 @@
+extends sswan_layout
+
+block content
+  // Hero
+  section.sswan-hero
+    .sswan-hero-content
+      h1 Your Mental & Social Wellness Companion
+      p SSWAN is a unique, innovative student-focused platform designed to provide mental & social wellness support to Nigerian University students through the right tools, resources, and support systems.
+      a.btn-sswan-primary(href='#') Download App
+      a.btn-sswan-secondary(href='#') Learn More
+    .sswan-hero-image
+      .mock-phone
+        .phone-logo S.S.W.A.N
+        .phone-sub ... Students Social Wellness Anonymous Network.
+        p(style="position:absolute; bottom: 20px; font-size:0.6rem; opacity: 0.5;") Created & Designed by Ajogi Adima
+
+  // Features
+  section.sswan-features-section
+    h2.sswan-section-title Features Designed For You
+    p Empowering Nigerian students with tools for better mental health and social connections.
+    .sswan-features-grid
+      .sswan-feature-card
+        .feature-icon-circle
+        h4 Mental Health Resources
+        p Access to curated mental health resources, self-assessment tools, and guided exercises to help you maintain emotional balance.
+      .sswan-feature-card
+        .feature-icon-circle
+        h4 Peer Support Network
+        p Connect with fellow students facing similar challenges in a safe, moderated environment for sharing and support.
+      .sswan-feature-card
+        .feature-icon-circle
+        h4 Wellness Planner
+        p Organize your academic and personal life with tools designed to reduce stress and improve time management.
+      .sswan-feature-card
+        .feature-icon-circle
+        h4 Anonymous Counseling
+        p Confidential access to professional counselors when you need someone to talk to about your challenges.
+      .sswan-feature-card
+        .feature-icon-circle
+        h4 Stress Alerts
+        p Personalized notifications that help you recognize and address stress before it becomes overwhelming.
+      .sswan-feature-card
+        .feature-icon-circle
+        h4 University Integration
+        p Features tailored to the Nigerian university experience, with resources specific to your institution.
+
+  // How it works
+  section.sswan-howitworks
+    h2.sswan-section-title How SSWAN Works
+    p Simple steps to better mental health and social wellness.
+    .how-container
+      .how-image
+        .mock-phone(style="background: #fdfdfd; color: var(--sswan-text); border-color: #eee; box-shadow: 0 10px 30px rgba(0,0,0,0.1); justify-content: flex-start;")
+          div(style="width:100%; height: 50px; background:var(--sswan-purple); color:white; display:flex; align-items:center; padding:0 20px;")
+            strong Group Chat
+          div(style="padding:20px; font-size: 0.8rem;")
+            div(style="background:var(--sswan-light); padding:10px; border-radius:10px; margin-bottom:10px;") Hey guys we have a new friend in our midst. Let's give a warm welcome.
+            div(style="background:#f1f5f9; padding:10px; border-radius:10px; margin-bottom:10px; text-align:right;") Happy to have you here.
+        
+      .how-steps
+        .how-step
+          .step-num 1
+          div
+            h4 Download & Register
+            p Get the app from your app store and create your secure account with your university credentials.
+        .how-step
+          .step-num 2
+          div
+            h4 Complete Your Profile
+            p Tell us a bit about yourself to help us personalize your SSWAN experience.
+        .how-step
+          .step-num 3
+          div
+            h4 Explore Resources
+            p Access mental health tools, connect with peers, and discover wellness activities tailored for you.
+        .how-step
+          .step-num 4
+          div
+            h4 Engage Regularly
+            p Make SSWAN part of your routine for ongoing support and continuous improvement in your wellness journey.
+
+  // Testimonials
+  section.sswan-testimonials
+    h2.sswan-section-title What Students Are Saying
+    p Hear from Nigerian university students who have transformed their wellness journey with SSWAN.
+    .test-grid
+      .test-card
+        .test-author
+          .author-initial A
+          div
+            strong Amina K.
+            br
+            span(style="font-size:0.8rem; opacity:0.8;") University of Lagos
+        p "SSWAN helped me through my most stressful semester. The peer support groups made me realize I wasn't alone in my struggles."
+        .stars
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+      .test-card
+        .test-author
+          .author-initial C
+          div
+            strong Chinedu O.
+            br
+            span(style="font-size:0.8rem; opacity:0.8;") University of Ibadan
+        p "The anonymous counseling feature saved me during exam period. Being able to talk to someone without judgment was exactly what I needed."
+        .stars
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star-half-stroke
+      .test-card
+        .test-author
+          .author-initial F
+          div
+            strong Fatima B.
+            br
+            span(style="font-size:0.8rem; opacity:0.8;") Ahmadu Bello University
+        p "I've made real friends through SSWAN's study buddy feature. It's more than an app - it's a community that understands student life."
+        .stars
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+          i.fa-solid.fa-star
+
+  // Banner
+  section.sswan-cta-banner
+    h2 Ready to Transform Your University Experience?
+    p Download SSWAN today and take the first step toward better mental health and social wellness.
+    .app-buttons
+      a.app-btn(href='#') 
+        i.fa-brands.fa-apple
+        span Download on the App Store
+      a.app-btn(href='#') 
+        i.fa-brands.fa-google-play
+        span Get it on Google Play
+
+  // About / FAQ
+  section.sswan-about-faq
+    .about-split
+      .about-text
+        h2.sswan-section-title About SSWAN
+        p SSWAN (Student Social Wellness App for Nigerians) is a prediagnosis initiative project developed to address the growing need for mental health support among Nigerian university students.
+        p Our mission is to provide accessible, culturally-relevant mental health resources and create supportive communities that help students thrive academically and personally.
+        p SSWAN is developed with input from mental health professionals, university counselors, and most importantly - Nigerian students themselves.
+        a.btn-sswan-primary(href='/about' style="margin-top:20px;") Learn More About Prediagnosis &rarr;
+      .about-phone
+        .mock-phone(style="background:#fbeff8; border-color:#eab8e4; color:var(--sswan-text); height: 500px;")
+          div(style="padding:20px; text-align:center;")
+            h4(style="color:var(--sswan-purple);") You Are Not Alone!
+            div(style="margin-top:20px; text-align:left;")
+              strong 01. Mental Wellness Beyond A Term.
+              br
+              br
+              strong 02. Not Just An Emotion, A Wellbeing
+              br
+              br
+              strong 03. I Am Never Out Of Time
+
+    .faq-section
+      h2.sswan-section-title(style="text-align:center; margin-bottom: 30px;") Frequently Asked Questions
+      p(style="text-align:center; margin-bottom: 40px;") Find answers to common questions about SSWAN.
+      .faq-item
+        .faq-q Is SSWAN really free to use?
+        p Yes! SSWAN is completely free for all Nigerian university students. We believe mental health support should be accessible to everyone.
+      .faq-item
+        .faq-q Which universities are supported?
+        p SSWAN currently supports all major Nigerian universities. If your institution isn't listed during registration, please contact us and we'll add it.
+      .faq-item
+        .faq-q Who are the counselors?
+        p Our counseling team consists of licensed mental health professionals with experience working with Nigerian students and understanding our cultural context.
+      .faq-item
+        .faq-q How can I provide feedback?
+        p We welcome all feedback! You can use the "Feedback" option in the app settings or email us directly at feedback@sswanapp.org.

@@ -159,6 +159,43 @@
     margin-left: 4px;
   }
   
+  .dropdown {
+    position: relative;
+  }
+
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    min-width: 200px;
+    box-shadow: var(--shadow-md);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1000;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-menu li {
+    display: block;
+  }
+
+  .dropdown-menu a {
+    display: block;
+    padding: 10px 20px;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+
+  .dropdown-menu a:hover {
+    background: var(--bg-light);
+    color: var(--primary);
+  }
+  
   .mobile-menu-toggle {
     display: none;
     background: none;

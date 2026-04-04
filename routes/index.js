@@ -18,4 +18,12 @@ router.get('/contact', function(req, res, next) {
   res.render('contact', { title: 'Contact - PreDiagnosis International' });
 });
 
+router.get('/initiatives/sswan', function(req, res, next) {
+  res.render('sswan', { title: 'SSWAN - PreDiagnosis International' });
+});
+
+router.get('/initiatives/sswan/admin', function(req, res, next) {
+  res.render('sswan_adminlogin', { title: 'SSWAN Admin - PreDiagnosis International' });
+});
+
 module.exports = router;
