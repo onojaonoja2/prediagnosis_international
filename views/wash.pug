@@ -1,0 +1,132 @@
+extends layout
+
+block content
+  // ===== WASH HERO SECTION =====
+  section.hero-section
+    .container
+      .hero-content(style="margin: 0 auto; text-align: center; max-width: 900px;")
+        h1.hero-title The WASH Initiative
+        p.hero-subtitle(style="margin-bottom: 5px;") The WASH Initiative is a comprehensive program aimed at improving water, sanitation, and hygiene (WASH) conditions in underserved communities. Our goal is to ensure that every individual has access to clean water, proper sanitation facilities, and hygiene education.
+
+  // ===== REACHING, RESCUING & MANAGING =====
+  section.wash-reaching
+    .container
+      h2.section-heading Reaching, Rescuing &
+        br
+        | Managing
+      .reaching-grid
+        .reaching-text
+          .blue-border-text
+            strong Bringing Safe Water, Sanitation & Hygiene to Our Communities. Empowering communities through sustainable WASH solutions.
+          p(style="margin-top: 20px; color: var(--text-muted);") Our WASH Programme ensures the delivery of appropriate grassroot-focused interventions by both direct provision of water, sanitation, and hygiene promotion and through coordination with local and international partners.
+        .reaching-image
+          .image-wrapper.rounded-lg.shadow-img
+            img.img-cover(src='/images/wash.avif' alt='Providing clean water')
+
+  // ===== OUR AIMS & OBJECTIVES =====
+  section.wash-objectives
+    .container
+      .objectives-header
+        .obj-left
+          h2.section-heading Our Aims & Objectives
+        .obj-right
+          p.text-muted The PDI Grassroot WASH Initiative focuses on improving community health through sustainable water, sanitation, and hygiene solutions while empowering local communities through education and engagement.
+      
+      .objectives-grid
+        .objective-card
+          .obj-icon: i.fa-solid.fa-hand-holding-medical
+          h4 Enhance
+            br
+            | Community Health
+        .objective-card
+          .obj-icon: i.fa-solid.fa-chalkboard-user
+          h4 Promote
+            br
+            | Hygiene Education
+        .objective-card
+          .obj-icon: i.fa-solid.fa-shield-virus
+          h4 Prevent Disease
+            br
+            | Outbreaks
+        .objective-card
+          .obj-icon: i.fa-solid.fa-venus-mars
+          h4 Gender Equality
+        .objective-card
+          .obj-icon: i.fa-solid.fa-glass-water
+          h4 Safe Drinking
+            br
+            | Water
+        .objective-card
+          .obj-icon: i.fa-solid.fa-toilet
+          h4 Sanitation
+            br
+            | Facilities
+        .objective-card
+          .obj-icon: i.fa-solid.fa-box-tissue
+          h4 Menstrual
+            br
+            | Hygiene Support
+        .objective-card
+          .obj-icon: i.fa-solid.fa-people-group
+          h4 Community
+            br
+            | Engagement
+            
+      .objectives-footer
+        p.text-muted Join us in our mission to transform lives and build resilient communities. Your support—whether through volunteering, donating, or sharing our story—makes a significant difference. 
+          strong(style="color: var(--secondary);") Together, we can create lasting change &rarr;
+          
+  // ===== OUTREACH PROGRAMS =====
+  section.wash-outreach
+    .container
+      .outreach-top
+        .outreach-top-left
+          span.text-orange(style="font-weight:bold; font-size: 0.9rem; margin-bottom: 15px; display:block;") Key Activities Over The Last 5 Years
+          h2.section-heading(style="color:white; margin-bottom: 0;") Our Outreach Programs Include Community Meetings, Educational Workshops, And Sanitation Activities
+        .outreach-top-right
+          p(style="color:white; font-weight: 500; margin-bottom: 30px; font-size: 0.95rem;") We have installed boreholes and constructed water treatment tanks to provide communities with access to clean, safe drinking water. Our team has built toilets and hygiene centers in local communities, markets, and schools, significantly improving sanitation standards.
+          .outreach-checklist
+            .check-item
+              i.fa-solid.fa-circle-check.text-orange
+              span Boreholes
+            .check-item
+              i.fa-solid.fa-circle-check.text-orange
+              span Water Treatment
+            .check-item
+              i.fa-solid.fa-circle-check.text-orange
+              span Hygiene Education
+            .check-item
+              i.fa-solid.fa-circle-check.text-orange
+              span Sanitation Facilities
+            .check-item
+              i.fa-solid.fa-circle-check.text-orange
+              span Disease Prevention
+
+      .numbered-cards-container
+        .number-card(data-num="01")
+          .num-card-icon: i.fa-solid.fa-clipboard-list
+          h4 Scaling Up
+          p Scaling up our initiatives to reach more children and families in communities across the region.
+          a.num-link(href='#') Our Strategy &rarr;
+        .number-card(data-num="02")
+          .num-card-icon: i.fa-solid.fa-dna
+          h4 Equitable Access
+          p Ensuring equitable access to climate-resilient, safely managed water and sanitation facilities.
+          a.num-link(href='#') Learn More &rarr;
+        .number-card(data-num="03")
+          .num-card-icon: i.fa-solid.fa-hands-bubbles
+          h4 Safe Hygiene
+          p Continuing to promote safe hygiene behaviors and reduce environmental risks for a healthier, more sustainable future.
+          a.num-link(href='#') Our Approach &rarr;
+
+  // ===== GET INVOLVED (CTA) =====
+  section.cta-banner-section(style="background-color: var(--primary); padding-top: 150px;")
+    .container
+      .cta-content
+        .cta-icon-area
+          i.fa-regular.fa-hospital.huge-icon(style="color: rgba(255,255,255,0.3);")
+        .cta-text-area
+          h2.text-white Get Involved
+          p.text-white-80 Join us in our mission to transform lives and build resilient communities. Your support—whether through volunteering, donating, or sharing our story—makes a significant difference. Together, we can create lasting change.
+        div(style="margin-left: auto; padding-left: 30px;")
+          a.btn.btn-dark.rounded-pill(href='#') Support Our Work &rarr;

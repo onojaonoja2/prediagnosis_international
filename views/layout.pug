@@ -21,12 +21,12 @@ html(lang="en")
             li: a.nav-link(href='/' class=(title === 'PreDiagnosis International' ? 'active' : '')) Home
             li: a.nav-link(href='/about' class=(title === 'About - PreDiagnosis International' ? 'active' : '')) About Us
             li.dropdown
-              a.nav-link(href='#' class=(title && title.includes('SSWAN') ? 'active' : '')) Initiatives 
+              a.nav-link(href='#' class=(title && (title.includes('SSWAN') || title.includes('WASH')) ? 'active' : '')) Initiatives 
                 i.fa-solid.fa-chevron-down
               ul.dropdown-menu
-                li: a(href='/initiatives/sswan') SSWAN
+                li: a(href='https://sswan.prediagnosis.org/' target='_blank') SSWAN
                 li: a(href='#') ECHO
-                li: a(href='#') WASH
+                li: a(href='/initiatives/wash') WASH
                 li: a(href='#') NIMEHSAAN
                 li: a(href='#') EARAHS
                 li: a(href='#') Mindrange
