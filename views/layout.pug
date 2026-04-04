@@ -18,8 +18,8 @@ html(lang="en")
           span.fallback-logo(style="display:none;") PREDIAGNOSIS
         nav.main-nav
           ul.nav-list
-            li: a.nav-link.active(href='/') Home
-            li: a.nav-link(href='/about') About Us
+            li: a.nav-link(href='/' class=(title === 'PreDiagnosis International' ? 'active' : '')) Home
+            li: a.nav-link(href='/about' class=(title === 'About - PreDiagnosis International' ? 'active' : '')) About Us
             li.dropdown
               a.nav-link(href='#') Initiatives 
                 i.fa-solid.fa-chevron-down
@@ -27,7 +27,7 @@ html(lang="en")
               a.nav-link(href='#') Services 
                 i.fa-solid.fa-chevron-down
             li: a.nav-link(href='/press') Press Releases
-            li: a.nav-link(href='/team') Our Team
+            li: a.nav-link(href='/team' class=(title === 'Team - PreDiagnosis International' ? 'active' : '')) Our Team
         button.mobile-menu-toggle
           i.fa-solid.fa-bars
           

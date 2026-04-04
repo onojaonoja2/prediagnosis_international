@@ -1,16 +1,142 @@
 extends layout
 
 block content
-  .hero
-    h1 About PreDiagnosis International
-    p.lead At PreDiagnosis International (PDI) we focus on early detection, treatment, management and medical research to reduce preventable deaths across Africa.
+  // ===== ABOUT HERO SECTION =====
+  section.hero-section
+    .hero-background
+      //- We use a gradient and background image via CSS
+    .container.hero-container
+      .hero-content
+        h1.hero-title Welcome To PreDiagnosis International
+        p.hero-subtitle Africa's leading "grassroots" healthcare delivery network!
+        .hero-actions
+          a.btn.btn-play(href='#')
+            span.play-icon-wrapper
+              i.fa-solid.fa-play
+            span.play-text See how we work
 
-  .content
-    h2 Our Mission
-    p We work to stop today what could stop you tomorrow — by prioritizing early detection, community outreach, and evidence-based interventions targeted at noncommunicable diseases (NCDs).
+  // ===== FOUNDER INTRODUCTION =====
+  section.founder-intro-section
+    .container
+      h2.section-heading.mb-5 An Introduction From 
+        br 
+        | The Founder Of PDI.
+      .founder-container
+        .founder-text-col
+          p.bold-intro 
+            strong Hello Friend! Do you know about one million Africans will die today? And about the same number tomorrow; and every day after that? Yes, the total number of registered deaths in Africa in 2023 was projected at 11.7 million, according to Statista.
+          p.text-muted My name is Elliot Orose. I'm the founder and CEO at PreDiagnosis International – PDI. In the year 2005, I stumbled on something that changed my life forever. I discovered how something as basic as "free BP screening outreach" was powerful enough to mean that lives who could have gone to an early grave had the chance to continue to walk the streets in Africa, for a few more years. This singular discovery has since grown into a consuming passion. As a man of average means, my wife and I have sunk more than $2m of our life savings to Reach, Rescue and Manage the personal health of not less than 2million vulnerable Africa population as at June, 2023.
+          p.text-muted Public Health Advocacy in Africa - very quickly, the vision grew beyond just free BP screening. We went on to discover that with very little we could do a lot more by way of educating the general populace on "how your personal health really works". The goal here is to get more and more Africans to start taking responsibility for one's own health. And since then, we have found ways to tell the story from the viewpoint of the importance of early intervention. And in the last few years we have mobilised our resources towards helping to curb the growing menace of leading Noncommunicable Diseases in Africa – cardiovascular disease and diabetes. Over time, we become known for this mantra; ...at PDI, we try to stop today, what could stop you tomorrow!
+          
+          .founder-actions
+            a.btn.btn-outline-primary.rounded-pill(href='/about') 
+        .founder-img-col
+          .image-wrapper.rounded-lg.shadow-img
+            img.img-cover(src='/images/elliotomose.png' alt='Founder CEO Elliot Orose')
 
-    h2 Our Approach
-    p Our community programs target vulnerable populations with practical local strategies and grassroots education. We combine E-Clinic, Mobile Clinic and Walk-in Clinic models to deliver scalable universal health coverage.
+  // ===== ADVOCACY SECTION =====
+  section.advocacy-section
+    .container
+      .advocacy-header-row
+        .advocacy-title
+          h2.section-heading Public Health 
+            br
+            | Advocacy In Africa
+        .advocacy-description
+          p.text-muted Very quickly, the vision grew beyond just free BP screening. We went on to discover that with very little we could do a lot more by way of educating the general populace on "how your personal health really works". The goal here is to get more and more Africans to start taking responsibility for one's own health.
+      
+      .advocacy-stats-grid
+        .stat-card
+          .stat-icon: i.fa-solid.fa-stethoscope
+          h4 20+ Years Of Experience
+        .stat-card
+          .stat-icon: i.fa-solid.fa-ranking-star
+          h4 95% Patient Satisfaction Rating
+        .stat-card
+          .stat-icon: i.fa-solid.fa-users
+          h4 5,000+ Patients Served Annually
+        .stat-card
+          .stat-icon: i.fa-solid.fa-user-doctor
+          h4 10+ Healthcare Providers On Staff
+        .stat-card
+          .stat-icon: i.fa-solid.fa-location-dot
+          h4 20+ Convenient Locations
+        .stat-card
+          .stat-icon: i.fa-solid.fa-briefcase-medical
+          h4 Our Mission
+        .stat-card
+          .stat-icon: i.fa-solid.fa-hospital
+          h4 Our Vision
+        .stat-card
+          .stat-icon: i.fa-solid.fa-bullseye
+          h4 Our Target
 
-    h2 Since 2013
-    p PreDiagnosis International has been pioneering a preventive-first model of care, focusing on personalized treatment and constant monitoring for best outcomes.
+      .advocacy-footer
+        p.text-muted At PDI, we try to stop today, what could stop you tomorrow! We're committed to helping resolve early symptoms of noncommunicable diseases every day, in communities across the continent of Africa. 
+          a.bold-link(href='/contact') Contact Us For More Information 
+            i.fa-solid.fa-arrow-right
+
+  // ===== DARK MODEL SECTION =====
+  section.dark-model-section
+    .container
+      .dark-model-header
+        p.text-primary.bold A RE-DEDIFINED "GRASSROOTS BASIC HEALTHCARE" MODEL FOR AFRICA, BY AFRICA!
+        .dark-model-split
+          .dark-model-title
+            h2.text-white We Are Aware, The Day May Never Come, Whereby There Will Be Qualified Resident Doctors In Every Hidden Village And Remote Dead Ends Across Africa!
+          .dark-model-desc
+            p.text-white-80 While the primary healthcare model in its current form has worked to a great extent in the cities across Africa; it has failed to materialise in the hinder and less populated and less accessible regions of the continent. What we at PDI discovered was the lack of a defined, viable long-term structure and model customised to fit into the culture and way of life in these remote Africa.
+            .feature-check-grid
+              .feature-check
+                i.fa-solid.fa-circle-check
+                span E-Clinic Services
+              .feature-check
+                i.fa-solid.fa-circle-check
+                span Mobile Clinic
+              .feature-check
+                i.fa-solid.fa-circle-check
+                span Walk-In Clinic
+              .feature-check
+                i.fa-solid.fa-circle-check
+                span Community Outreach
+              .feature-check
+                i.fa-solid.fa-circle-check
+                span Preventive Care
+
+      .phase-cards-grid
+        .phase-card
+          .phase-header
+            .phase-icon: i.fa-solid.fa-clipboard-list
+            .phase-num 01
+          h4 Free BP Screening Outreach
+          p PDI offers free blood pressure screening to identify those at risk of cardiovascular disease before symptoms worsen.
+          a.phase-link(href='#') Screening Schedule 
+            i.fa-solid.fa-arrow-right
+            
+        .phase-card
+          .phase-header
+            .phase-icon: i.fa-solid.fa-dna
+            .phase-num 02
+          h4 Health Education Programs
+          p Educating the general populace on how personal health works and the importance of taking responsibility.
+          a.phase-link(href='#') Learn More 
+            i.fa-solid.fa-arrow-right
+            
+        .phase-card
+          .phase-header
+            .phase-icon: i.fa-solid.fa-pills
+            .phase-num 03
+          h4 Noncommunicable Disease Management
+          p We focus on early intervention for cardiovascular disease and diabetes to prevent complications.
+          a.phase-link(href='#') Our Approach 
+            i.fa-solid.fa-arrow-right
+
+  // ===== CTA BANNER SECTION =====
+  section.cta-banner-section
+    .container
+      .cta-content
+        .cta-icon-area
+          i.fa-solid.fa-hospital-user.huge-icon
+        .cta-text-area
+          h2.text-white Don't Let Your Health Take A Backseat!
+          p.text-white-80 Schedule an appointment with one of our experienced medical professionals today! Our goal is to Reach, Rescue and Manage the personal basic health of twenty million vulnerable population across Africa by 2030.
