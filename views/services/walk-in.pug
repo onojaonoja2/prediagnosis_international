@@ -1,0 +1,58 @@
+extends ../layout
+
+block content
+  // ===== WALK-IN SERVICES HERO SECTION =====
+  section.hero-section(style="background: linear-gradient(135deg, #13203b 0%, #1c305a 100%); padding: 120px 0 80px;")
+    .container
+      .hero-content(style="margin: 0 auto; text-align: center; max-width: 900px;")
+        h1.hero-title(style="color: white; font-size: 3.5rem; margin-bottom: 20px;") PDI Walk-in Services
+        p.hero-subtitle(style="color: rgba(255,255,255,0.8); font-size: 1.2rem; margin-bottom: 5px;") Quick, accessible, and reliable in-person medical consultations at our state-of-the-art facilities.
+
+  // ===== OVERVIEW SECTION =====
+  section.service-overview(style="padding: 80px 0;")
+    .container
+      .reaching-grid(style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;")
+        .reaching-text
+          .blue-border-text(style="border-left: 4px solid var(--secondary); padding-left: 20px; margin-bottom: 30px;")
+            strong(style="font-size: 1.5rem; color: var(--primary);") Quality Healthcare, Right Around the Corner.
+          p(style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;") Our Walk-in Services are designed for patients who need immediate, non-emergency medical attention. Staffed by experienced physicians and nurses, our walk-in clinics offer a wide range of medical services without the need for prior appointments.
+          ul(style="margin-top: 20px; color: var(--text-muted); padding-left: 20px; line-height: 1.8;")
+            li Comprehensive physical examinations
+            li Diagnostic laboratory tests and screenings
+            li Treatment of minor illnesses and injuries
+            li Referrals to specialized care when needed
+        .reaching-image
+          .image-wrapper.rounded-lg.shadow-img(style="border-radius: 15px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1);")
+            img.img-cover(src='/images/PDI walk-in services.jpeg' alt='PDI Walk-in Services' style="width: 100%; height: auto; display: block;" onerror="this.src='https://placehold.co/800x600/13203b/FFF?text=Walk-in+Services'")
+
+  // ===== FEATURES SECTION =====
+  section.service-features(style="padding: 80px 0; background-color: #f8f9fa;")
+    .container
+      .text-center(style="margin-bottom: 50px; text-align: center;")
+        h2.section-heading(style="color: var(--primary);") What to Expect
+      
+      .objectives-grid(style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;")
+        .objective-card(style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);")
+          .obj-icon(style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px;"): i.fa-solid.fa-door-open
+          h4 No Appointment Needed
+          p(style="color: var(--text-muted); font-size: 0.95rem; margin-top: 15px;") Simply walk in during our operating hours and get attended to by our staff.
+        
+        .objective-card(style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);")
+          .obj-icon(style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px;"): i.fa-solid.fa-stethoscope
+          h4 Comprehensive Care
+          p(style="color: var(--text-muted); font-size: 0.95rem; margin-top: 15px;") From diagnosis to treatment, we provide holistic care for common ailments.
+        
+        .objective-card(style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);")
+          .obj-icon(style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px;"): i.fa-solid.fa-vial-circle-check
+          h4 On-site Diagnostics
+          p(style="color: var(--text-muted); font-size: 0.95rem; margin-top: 15px;") Fast and accurate test results with our fully equipped on-site laboratories.
+
+  // ===== GET INVOLVED (CTA) =====
+  section.cta-banner-section(style="background-color: var(--primary); padding: 80px 0;")
+    .container
+      .cta-content(style="display: flex; align-items: center; justify-content: space-between;")
+        .cta-text-area(style="flex: 1;")
+          h2.text-white(style="color: white; margin-bottom: 15px;") Find a Clinic Near You
+          p.text-white-80(style="color: rgba(255,255,255,0.8); font-size: 1.1rem; max-width: 600px;") Visit any of our state-of-the-art walk-in clinics for prompt medical attention. Open daily with friendly staff ready to assist you.
+        div(style="margin-left: 30px;")
+          a.btn.btn-dark.rounded-pill(href='/contact' style="background: var(--secondary); color: white; padding: 15px 30px; text-decoration: none; border-radius: 50px; font-weight: bold;") Find Locations &rarr;

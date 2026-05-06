@@ -1,0 +1,58 @@
+extends ../layout
+
+block content
+  // ===== E-CLINIC HERO SECTION =====
+  section.hero-section(style="background: linear-gradient(135deg, var(--primary) 0%, #1a2a4f 100%); padding: 120px 0 80px;")
+    .container
+      .hero-content(style="margin: 0 auto; text-align: center; max-width: 900px;")
+        h1.hero-title(style="color: white; font-size: 3.5rem; margin-bottom: 20px;") PDI E-Clinic Services
+        p.hero-subtitle(style="color: rgba(255,255,255,0.8); font-size: 1.2rem; margin-bottom: 5px;") Providing remote healthcare consultations and digital health management for comprehensive care from anywhere.
+
+  // ===== OVERVIEW SECTION =====
+  section.service-overview(style="padding: 80px 0;")
+    .container
+      .reaching-grid(style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;")
+        .reaching-text
+          .blue-border-text(style="border-left: 4px solid var(--secondary); padding-left: 20px; margin-bottom: 30px;")
+            strong(style="font-size: 1.5rem; color: var(--primary);") Telehealth at your fingertips. Bringing healthcare to your home.
+          p(style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;") Our E-Clinic services allow patients to connect with our qualified medical professionals through secure video, audio, and text consultations. Whether you need a follow-up, a quick diagnosis, or a second opinion, our E-Clinic is designed to make healthcare accessible without the need to travel.
+          ul(style="margin-top: 20px; color: var(--text-muted); padding-left: 20px; line-height: 1.8;")
+            li 24/7 Access to medical professionals
+            li Secure and private consultations
+            li Digital prescription and pharmacy routing
+            li Comprehensive electronic health records
+        .reaching-image
+          .image-wrapper.rounded-lg.shadow-img(style="border-radius: 15px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1);")
+            img.img-cover(src='/images/PDI E-clinic Services.jpeg' alt='PDI E-clinic' style="width: 100%; height: auto; display: block;" onerror="this.src='https://placehold.co/800x600/13203b/FFF?text=PDI+E-Clinic'")
+
+  // ===== FEATURES SECTION =====
+  section.service-features(style="padding: 80px 0; background-color: #f8f9fa;")
+    .container
+      .text-center(style="margin-bottom: 50px; text-align: center;")
+        h2.section-heading(style="color: var(--primary);") Why Choose Our E-Clinic?
+      
+      .objectives-grid(style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;")
+        .objective-card(style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);")
+          .obj-icon(style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px;"): i.fa-solid.fa-user-doctor
+          h4 Expert Doctors
+          p(style="color: var(--text-muted); font-size: 0.95rem; margin-top: 15px;") Consult with highly qualified specialists from the comfort of your home.
+        
+        .objective-card(style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);")
+          .obj-icon(style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px;"): i.fa-solid.fa-stopwatch
+          h4 Time Saving
+          p(style="color: var(--text-muted); font-size: 0.95rem; margin-top: 15px;") Skip the waiting room. Get immediate attention when you need it most.
+        
+        .objective-card(style="background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);")
+          .obj-icon(style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px;"): i.fa-solid.fa-shield-halved
+          h4 Secure & Private
+          p(style="color: var(--text-muted); font-size: 0.95rem; margin-top: 15px;") Your health data is encrypted and strictly confidential.
+
+  // ===== GET INVOLVED (CTA) =====
+  section.cta-banner-section(style="background-color: var(--primary); padding: 80px 0;")
+    .container
+      .cta-content(style="display: flex; align-items: center; justify-content: space-between;")
+        .cta-text-area(style="flex: 1;")
+          h2.text-white(style="color: white; margin-bottom: 15px;") Ready to Book a Consultation?
+          p.text-white-80(style="color: rgba(255,255,255,0.8); font-size: 1.1rem; max-width: 600px;") Experience healthcare without boundaries. Register now to access our E-Clinic platform and speak to a doctor today.
+        div(style="margin-left: 30px;")
+          a.btn.btn-dark.rounded-pill(href='#' style="background: var(--secondary); color: white; padding: 15px 30px; text-decoration: none; border-radius: 50px; font-weight: bold;") Book Appointment &rarr;
