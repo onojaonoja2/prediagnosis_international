@@ -1,19 +1,100 @@
 extends layout
 
 block content
-  .hero
-    h1 Our Team
-    p.lead Dedicated clinicians, researchers, and administrators working across the continent.
+  // ===== TEAM HERO SECTION =====
+  section.hero-section
+    .hero-background
+    .container.hero-container
+      .hero-content
+        h1.hero-title Our Team
+        p.hero-subtitle Dedicated clinicians, researchers, and administrators working across the continent.
+        .hero-actions
+          a.btn.btn-play(href='#team-grid')
+            span.play-icon-wrapper
+              i.fa-solid.fa-users
+            span.play-text Meet the team
 
-  .team-list
-    .member
-      h3 PreDiagnosis Admin
-      p High grade administrative staff that manage and coordinate our worldwide programs.
+  // ===== TEAM GRID SECTION =====
+  section#team-grid.team-section
+    .container
+      .section-heading.text-center.mb-5
+        h2.text-primary Executive Leadership &amp; Medical Experts
+        p.text-muted High grade administrative staff, doctors, nurses, pharmacists, and research teams managing our worldwide programs.
+      
+      .team-grid
+        //- Admin / Leadership
+        .team-card
+          .team-card-img-wrapper
+            img.team-card-img(src="https://placehold.co/400x500/13203b/FFF?text=Team+Member" alt="Placeholder")
+            .team-social-overlay
+              a(href="#"): i.fa-brands.fa-linkedin-in
+              a(href="#"): i.fa-brands.fa-twitter
+          .team-card-body
+            h3.team-name Dr. Jane Doe
+            p.team-role Executive Director
+            p.team-dept PreDiagnosis Admin
+            
+        .team-card
+          .team-card-img-wrapper
+            img.team-card-img(src="https://placehold.co/400x500/13203b/FFF?text=Team+Member" alt="Placeholder")
+            .team-social-overlay
+              a(href="#"): i.fa-brands.fa-linkedin-in
+              a(href="#"): i.fa-brands.fa-twitter
+          .team-card-body
+            h3.team-name John Smith
+            p.team-role Chief Medical Officer
+            p.team-dept Clinical Department
+            
+        .team-card
+          .team-card-img-wrapper
+            img.team-card-img(src="https://placehold.co/400x500/13203b/FFF?text=Team+Member" alt="Placeholder")
+            .team-social-overlay
+              a(href="#"): i.fa-brands.fa-linkedin-in
+              a(href="#"): i.fa-brands.fa-twitter
+          .team-card-body
+            h3.team-name Dr. Sarah Lee
+            p.team-role Head of Research
+            p.team-dept Research & Outreach
 
-    .member
-      h3 Clinical Department
-      p Doctors, nurses, pharmacists, and lab scientists delivering community-focused care.
+        .team-card
+          .team-card-img-wrapper
+            img.team-card-img(src="https://placehold.co/400x500/13203b/FFF?text=Team+Member" alt="Placeholder")
+            .team-social-overlay
+              a(href="#"): i.fa-brands.fa-linkedin-in
+              a(href="#"): i.fa-brands.fa-twitter
+          .team-card-body
+            h3.team-name Michael Chen
+            p.team-role Lead Pharmacist
+            p.team-dept Clinical Department
 
-    .member
-      h3 Research & Outreach
-      p Teams conducting grassroots research and developing community interventions to reduce NCD burden.
+        .team-card
+          .team-card-img-wrapper
+            img.team-card-img(src="https://placehold.co/400x500/13203b/FFF?text=Team+Member" alt="Placeholder")
+            .team-social-overlay
+              a(href="#"): i.fa-brands.fa-linkedin-in
+              a(href="#"): i.fa-brands.fa-twitter
+          .team-card-body
+            h3.team-name Emily Davis
+            p.team-role Operations Manager
+            p.team-dept PreDiagnosis Admin
+            
+        .team-card
+          .team-card-img-wrapper
+            img.team-card-img(src="https://placehold.co/400x500/13203b/FFF?text=Team+Member" alt="Placeholder")
+            .team-social-overlay
+              a(href="#"): i.fa-brands.fa-linkedin-in
+              a(href="#"): i.fa-brands.fa-twitter
+          .team-card-body
+            h3.team-name Dr. Robert Taylor
+            p.team-role Outreach Coordinator
+            p.team-dept Research & Outreach
+
+  // ===== CTA BANNER SECTION =====
+  section.cta-banner-section
+    .container
+      .cta-content
+        .cta-icon-area
+          i.fa-solid.fa-user-doctor.huge-icon
+        .cta-text-area
+          h2.text-white Join Our Growing Network
+          p.text-white-80 We are always looking for passionate healthcare professionals and volunteers to help us expand our reach across Africa.

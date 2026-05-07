@@ -1363,3 +1363,117 @@
     text-align: left;
   }
 }
+
+/* ===== TEAM SECTION ===== */
+.team-hero {
+  background: linear-gradient(135deg, rgba(19,32,59,0.9), rgba(19,32,59,0.7)), url("https://placehold.co/1920x600/13203b/FFF?text=Team+Background");
+  background-size: cover;
+  background-position: center;
+}
+
+.team-section {
+  padding: 80px 0;
+  background-color: var(--bg-light);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.team-card {
+  background: var(--bg-white);
+  border-radius: var(--rounded-lg, 16px);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+
+.team-card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+}
+
+.team-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-card-img {
+  transform: scale(1.05);
+}
+
+.team-social-overlay {
+  position: absolute;
+  bottom: -60px;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(19,32,59,0.9), transparent);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  transition: bottom 0.3s ease;
+}
+
+.team-card:hover .team-social-overlay {
+  bottom: 0;
+}
+
+.team-social-overlay a {
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.team-social-overlay a:hover {
+  background: #fff;
+  color: var(--primary);
+  transform: scale(1.1);
+}
+
+.team-card-body {
+  padding: 25px;
+  text-align: center;
+}
+
+.team-name {
+  font-size: 1.25rem;
+  margin-bottom: 5px;
+  color: var(--secondary);
+}
+
+.team-role {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.team-dept {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+/* Utilities */
+.mb-5 { margin-bottom: 3rem; }
+.text-primary { color: var(--primary) !important; }
