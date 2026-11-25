@@ -12,10 +12,10 @@ block content
         .hero-actions
           a.btn.btn-white.rounded-pill(href='/about') More About Us 
             i.fa-solid.fa-arrow-right
-          a.btn.btn-play(href='#')
+          button.btn.btn-play(type='button' data-open-video)
             span.play-icon-wrapper
               i.fa-solid.fa-play
-            span.play-text See how we work
+            span.play-text Watch Now
 
   // ===== INFO CARDS (OVERLAPPING HERO) =====
   section.info-cards-section
@@ -36,6 +36,17 @@ block content
           p.text-muted Provide all medical aspects practice
           a.card-link(href='/team' style='color: var(--primary); margin-top: auto;') See Our Team
             i.fa-solid.fa-arrow-right
+
+  dialog#how-it-works-dialog.video-dialog(aria-labelledby='how-it-works-title')
+    .video-dialog-content
+      .video-dialog-header
+        h2#how-it-works-title Watch how we work
+        button.video-dialog-close(type='button' aria-label='Close video' data-close-video)
+          i.fa-solid.fa-xmark
+      video.homepage-video(controls preload='none')
+        source(src='/videos/drjohn.mp4' type='video/mp4')
+        | Your browser does not support HTML video.
+  script(src='/javascripts/home.js' defer)
 
   // ===== ABOUT SECTION =====
   section.about-section
@@ -127,7 +138,7 @@ block content
       p.text-white-80 A wise man once said; “the diabetes, hypertension, stroke, heart attack, cancer and kidney failure of today, were nothing more than mere 'seed,' yesterday! At PDI, we believe, addressing NCDs at 'seed stages' is a concept that cannot be swept aside, if we are really serious about tackling Africa's increasing healthcare burden. That's why over time, we became known for the following; at PDI, we try to stop today, what could stop you tomorrow!
       p.text-white-80 Our research across the continent reveals an unhealthy pattern of self-medication. Pharmacies and local drugs stores have been adopted as grassroots (primary) healthcare point by close to 70% of the population in the continent. In rural Africa, a patient may never get to sit before a doctor more than five times in his or her life-time. And that's usually as a result of some intervention outreach by an NGO. For the rest of their lives, they are left at the mercy of pharmacy attendants as the only alternative to a GP. Growing rate of organ damages such as sleep rise in kidney failure in Africa is a direct result. At PDI, we decided to do something about the situation.
     .strategy-image
-      img.img-cover(src='/images/team_picture.jpeg' alt='Management Team')
+      img.img-cover(src='/images/teamimage.jpg' alt='PreDiagnosis International community health team')
 
   // ===== STANDARD SECTION =====
   section.standard-section
