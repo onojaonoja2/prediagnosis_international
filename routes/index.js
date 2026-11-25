@@ -14,6 +14,10 @@ router.get('/team', function(req, res, next) {
   res.render('team', { title: 'Team - PreDiagnosis International' });
 });
 
+router.get(['/press', '/press-releases.php'], function(req, res, next) {
+  res.render('press', { title: 'Press Releases - PreDiagnosis International' });
+});
+
 router.get('/contact', function(req, res, next) {
   res.render('contact', { title: 'Contact - PreDiagnosis International' });
 });

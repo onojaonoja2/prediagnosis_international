@@ -37,7 +37,7 @@ html(lang="en")
                 li: a(href='/services/e-clinic') PDI E-clinic Services
                 li: a(href='/services/mobile-outreach') PDI Mobile Clinic Outreach Services
                 li: a(href='/services/walk-in') PDI Walk-in Services
-            li: a.nav-link(href='/press') Press Releases
+            li: a.nav-link(href='/press' class=(title === 'Press Releases - PreDiagnosis International' ? 'active' : '')) Press Releases
             li: a.nav-link(href='/team' class=(title === 'Team - PreDiagnosis International' ? 'active' : '')) Our Team
         button.mobile-menu-toggle
           i.fa-solid.fa-bars
