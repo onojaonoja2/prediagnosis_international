@@ -1483,6 +1483,120 @@
 .mb-5 { margin-bottom: 3rem; }
 .text-primary { color: var(--primary) !important; }
 
+.contact-page {
+  min-height: 70vh;
+  padding: 80px 0;
+  background-color: var(--bg-light);
+}
+
+.contact-page-header {
+  max-width: 700px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.contact-page-header h1 {
+  margin-bottom: 12px;
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+}
+
+.contact-page-header > p:last-child {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.contact-eyebrow {
+  margin-bottom: 12px;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 800px);
+  justify-content: center;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.contact-info-card {
+  padding: 36px;
+  border-radius: 16px;
+  background: var(--bg-white);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-info-card {
+  color: #fff;
+  background: var(--secondary);
+}
+
+.contact-info-card h2 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+.contact-info-card h2 {
+  color: #fff;
+}
+
+.contact-info-card > p {
+  margin-bottom: 28px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.contact-info-list {
+  display: grid;
+  gap: 24px;
+}
+
+.contact-info-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.contact-info-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--primary);
+}
+
+.contact-info-label {
+  display: block;
+  margin-bottom: 4px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.85rem;
+}
+
+.contact-info-list a,
+.contact-info-list li p {
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .contact-page {
+    padding: 56px 0;
+  }
+
+  .contact-page-header {
+    margin-bottom: 32px;
+  }
+
+  .contact-info-card {
+    padding: 26px;
+  }
+}
+
 .video-dialog {
   width: min(900px, calc(100vw - 32px));
   max-width: none;
